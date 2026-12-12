@@ -1,0 +1,5 @@
+My name is Abeer Irshad Ali.
+I am a BS Computer Science student at Mohammad Ali Jinnah University.
+I am interested in software development.
+I am learning C++, HTML, CSS and JavaScript.
+My goal is to become a skilled Full Stack Developer.
